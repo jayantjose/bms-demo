@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>BMS brochure</title>
+<meta name="claude:search" content="A colourful product brochure for BMS, a business management program for trading companies in the Gulf and India. It shows real screens and short screen videos of invoices, stock, accounts, reports, an AI assistant, customer follow-up and counter sales. A button switches the whole page, its pictures and videos between English and Arabic. Also: product tour, feature overview, landing page.">
+<meta name="description" content="BMS runs sales, purchases, stock, cash, accounts and customers in one place, in English and Arabic.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1a1033;--soft:#574d70;--violet:#6d28d9;--pink:#be185d;--orange:#c2410c;--teal:#0f766e;--blue:#1d4ed8;--sun:#fbbf24;
+--head:'Plus Jakarta Sans','Segoe UI',sans-serif;--text:Inter,'Segoe UI',sans-serif}
+[lang=ar]{--head:Alexandria,'Segoe UI',Tahoma,sans-serif;--text:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0;text-wrap:balance}
+[lang=ar] :is(h1,h2,h3){line-height:1.35}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:800}
+h2{font-size:clamp(28px,3.8vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(52px,7vw,104px)}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:60ch;margin-top:16px}
+
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #ebe5f7}
+header .w{display:flex;align-items:center;gap:12px;height:64px}
+header img{width:40px;height:40px}
+header b{font:800 20px var(--head)}
+header nav{display:flex;gap:22px;margin-inline:auto;font-weight:500}
+header nav a{text-decoration:none;padding-block:10px}
+header nav a:hover{color:var(--violet);text-decoration:underline;text-underline-offset:6px}
+#lang{margin-inline-start:0;min-height:44px;padding:0 20px;border:2px solid var(--violet);border-radius:99px;background:#fff;color:var(--violet);font:700 16px 'IBM Plex Sans Arabic','Segoe UI',sans-serif;cursor:pointer}
+#lang:hover{background:var(--violet);color:#fff}
+@media(max-width:860px){header nav{display:none}#lang{margin-inline-start:auto}}
+
+.hero{color:#fff;background:linear-gradient(135deg,#6d28d9,#be185d 60%,#c2410c);padding-bottom:0;overflow:clip;display:flow-root}
+.hero .lead{color:#fff}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:12px;font-weight:700;text-decoration:none;background:#fff;color:#5b21b6}
+.btn:hover{background:var(--sun);color:var(--ink)}
+.btn.line{background:none;color:#fff;border:2px solid #fff}
+.btn.line:hover{background:#fff;color:#5b21b6}
+.stage{position:relative;margin-top:44px;padding-inline-end:9%}
+.stage>.shot{border-radius:16px 16px 0 0;margin-bottom:-6%}
+.stage .phone{position:absolute;inset-inline-end:0;bottom:-40px;width:21%}
+
+.shot{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px #1a103340;cursor:zoom-in}
+.shot img{width:100%}
+video.shot{cursor:auto;background:#fff}
+.phone{border:7px solid #1a1033;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 20px 50px #1a103366}
+figure{margin:0}
+figcaption{margin-top:12px;font-size:15px;opacity:.88}
+
+.jump{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:0;margin:36px 0 0;list-style:none}
+.jump a{display:flex;flex-direction:column;gap:6px;height:100%;padding:22px;border-radius:18px;color:#fff;text-decoration:none;transition:translate .2s}
+.jump a:hover{translate:0 -4px}
+.jump span{font-size:16px;line-height:1.45}
+.jump svg{width:34px;height:34px;margin-bottom:8px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1000px){.jump{grid-template-columns:1fr 1fr}}
+
+.violet{background:var(--violet)}.pink{background:var(--pink)}.orange{background:var(--orange)}.teal{background:var(--teal)}.blue{background:var(--blue)}.dark{background:#1a1033}
+:is(.violet,.pink,.orange,.teal,.blue,.dark){color:#fff}
+.lav{background:#f3edff}.peach{background:#fff1e6}.mint{background:#e4f7f3}.rose{background:#ffeaf3}
+
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.two.flip>:first-child{order:2}.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+@media(max-width:860px){.two,.two.flip,.pair{grid-template-columns:minmax(0,1fr)}.two.flip>:first-child{order:0}}
+ul.ok{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+ul.ok li{position:relative;padding-inline-start:34px}
+ul.ok li::before{content:"";position:absolute;inset-inline-start:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--sun)}
+ul.ok li::after{content:"";position:absolute;inset-inline-start:7px;top:8px;width:6px;height:10px;border:solid #1a1033;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.cols{grid-template-columns:repeat(3,1fr)!important;column-gap:32px!important}
+@media(max-width:860px){.cols{grid-template-columns:1fr!important}}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;list-style:none;padding:0;margin:40px 0 0}
+.steps li{padding:20px;border-radius:16px;background:#fff;color:var(--ink)}
+.steps b{display:block;font:800 18px var(--head);color:var(--violet);margin-bottom:4px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.steps{grid-template-columns:1fr}}
+
+.papers{display:grid;grid-template-columns:1.45fr 1.45fr .78fr;gap:24px;align-items:start;margin-top:40px}
+.papers .shot{border-radius:6px}
+@media(max-width:700px){.papers{grid-template-columns:1fr}.papers figure:last-child{max-width:260px;margin:auto}}
+
+.gap2{margin-top:40px}.gap{margin-top:clamp(52px,7vw,104px)}.big{font-size:clamp(24px,2.8vw,34px);font-weight:800}
+.ask{display:grid;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.ask li{justify-self:start;padding:11px 18px;border-radius:18px 18px 18px 4px;background:#fff;color:var(--ink);font-weight:500}
+[dir=rtl] .ask li{border-radius:18px 18px 4px 18px}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+.four p{margin-top:6px}
+@media(max-width:1000px){.four{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.four{grid-template-columns:1fr}}
+.note{margin-top:32px;font-size:15px;max-width:80ch}
+
+.tel{max-width:300px;margin:auto}
+.lands{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:40px 0 0}
+.lands div{padding:22px;border-radius:18px;color:#fff}
+.lands dt{font-weight:500}.lands dd{margin:0}
+.lands .n{font:800 34px/1.2 var(--head);margin-block:6px}
+@media(max-width:1000px){.lands{grid-template-columns:1fr 1fr}.lands div:last-child{grid-column:1/-1}}
+@media(max-width:380px){.lands{grid-template-columns:1fr}}
+
+.all{columns:3;column-gap:22px;margin-top:40px}
+.all div{break-inside:avoid;margin-bottom:22px;padding:24px;border-radius:18px;background:#fff}
+.all h3{color:var(--c)}
+.all ul{margin:12px 0 0;padding-inline-start:20px}
+.all li{margin-block:5px}.all li::marker{color:var(--c)}
+@media(max-width:1000px){.all{columns:2}}@media(max-width:640px){.all{columns:1}}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.plans article{padding:28px;border-radius:20px;color:#fff}
+.plans h3{font-size:28px}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+
+.end{color:#fff;background:linear-gradient(135deg,#6d28d9,#be185d 60%,#c2410c)}
+.end .w{text-align:center}.end .lead{margin-inline:auto}.end .go{justify-content:center}
+footer{background:#1a1033;color:#d9cff0;padding-block:28px;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+dialog{width:min(96vw,1500px);max-width:none;max-height:94vh;padding:0;border:0;border-radius:14px;overflow:auto;background:#fff}
+dialog::backdrop{background:#1a1033d9}
+dialog img{width:100%}
+dialog.tall{width:min(96vw,760px)}
+dialog button{position:sticky;top:10px;float:inline-end;margin:10px;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:#1a1033;color:#fff;font:700 16px var(--text);cursor:pointer;z-index:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.jump a{transition:none}}
+@media(max-width:640px){
+ .stage{padding:0;margin-top:36px}.stage>.shot{display:none}.stage .phone{position:static;width:250px;margin:0 auto -60px}
+ .m{max-width:320px;margin-inline:auto;border:7px solid #1a1033;border-radius:30px}
+ .m img{aspect-ratio:4/5;object-fit:cover;object-position:top}
+ .pair{gap:36px}figcaption{text-align:center}
+ .jump{gap:10px}.jump a{padding:16px}
+}
+@media print{header,video,.go{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+  <img src="img/logo.png" alt="" width="40" height="40"><b>BMS</b>
+  <nav>
+    <a href="#sell" data-ar="المبيعات">Sales</a>
+    <a href="#stock" data-ar="المخزون">Stock</a>
+    <a href="#money" data-ar="الحسابات">Accounts</a>
+    <a href="#ai" data-ar="الذكاء الاصطناعي">AI</a>
+    <a href="#customers" data-ar="العملاء">Customers</a>
+    <a href="#features" data-ar="كل المزايا">All features</a>
+  </nav>
+  <button id="lang" type="button" lang="ar">عربي</button>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+  <h1 data-ar="أدر عملك كله من مكان واحد">Run your whole business in one place</h1>
+  <p class="lead" data-ar="المبيعات والمشتريات والمخزون والنقد والحسابات والعملاء في برنامج واحد سهل، على الحاسوب والهاتف، مع مساعد ذكي يجيب عن أسئلتك.">Sales, purchases, stock, cash, accounts and customers in one easy program. On your computer and your phone, with an AI assistant that answers your questions.</p>
+  <div class="go">
+    <a class="btn" data-sales href="https://bms.icomtechnologies.in/contact-sales" data-ar="تواصل مع المبيعات">Contact sales</a>
+    <a class="btn line" href="#sell" data-ar="شاهد كيف يعمل">See it work</a>
+  </div>
+  <div class="stage">
+    <button class="shot" type="button"><img src="dubai/img/en/dashboard.webp" width="2560" height="1600" alt="BMS dashboard with tasks, tips and sales figures" data-ar-alt="لوحة تحكم BMS مع المهام وأرقام المبيعات"></button>
+    <div class="phone"><img src="dubai/img/en/dashboard-m.webp" width="780" height="1560" alt="The same dashboard on a phone" data-ar-alt="لوحة التحكم نفسها على الهاتف"></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2 data-ar="كل ما تحتاجه شركتك التجارية">Everything a trading business needs</h2>
+  <ul class="jump" id="jump"></ul>
+</div></section>
+
+<section id="sell" class="violet"><div class="w">
+  <div class="two">
+    <div>
+      <h2 data-ar="فاتورة في نصف دقيقة">An invoice in half a minute</h2>
+      <p class="lead" data-ar="اختر العميل، واكتب المنتج، وأدخل الكمية. يحسب BMS السعر والضريبة والإجمالي.">Pick the customer, type the product, enter the quantity. BMS works out the price, the tax and the total.</p>
+      <ul class="ok">
+        <li data-ar="أضف عميلاً أو منتجاً جديداً دون مغادرة الفاتورة">Add a new customer or product without leaving the invoice</li>
+        <li data-ar="امسح الباركود، أو أضف فئة كاملة مرة واحدة">Scan a barcode, or add a whole category at once</li>
+        <li data-ar="يظهر رصيد العميل وحد ائتمانه أثناء العمل">See the customer’s balance and credit limit as you work</li>
+      </ul>
+    </div>
+    <figure>
+      <video class="shot" muted loop playsinline controls preload="none" width="1920" height="1200" poster="dubai/video/invoice-en.webp" src="dubai/video/invoice-en.mp4" aria-label="Making an invoice in BMS"></video>
+      <figcaption data-ar="تسجيل حقيقي: فاتورة لمنتجين">Real recording: an invoice for two products</figcaption>
+    </figure>
+  </div>
+  <ol class="steps">
+    <li><b data-ar="عرض السعر">Estimate</b><span data-ar="أرسله وتابع موافقة العميل.">Send it and follow the customer’s approval.</span></li>
+    <li><b data-ar="الفاتورة">Invoice</b><span data-ar="من عرض السعر، كاملة أو على أجزاء.">Made from the estimate, in full or in parts.</span></li>
+    <li><b data-ar="إشعار التسليم">Delivery note</b><span data-ar="سلّم على دفعات، ويعرف BMS ما تبقى.">Deliver in parts. BMS knows what is left.</span></li>
+    <li><b data-ar="سند القبض">Receipt</b><span data-ar="سجّل المبلغ وتُسوّى الفاتورة.">Record the money and the invoice is settled.</span></li>
+  </ol>
+</div></section>
+
+<section class="peach"><div class="w">
+  <h2 data-ar="مستندات تليق بعملائك، بالعربية والإنجليزية">Papers your customers can read, in Arabic and English</h2>
+  <p class="lead" data-ar="شعارك وختمك وتوقيعك وألوانك. احفظها PDF أو أرسلها بالبريد الإلكتروني من BMS مباشرة.">Your logo, seal, signature and colours. Save them as PDF or email them straight from BMS.</p>
+  <div class="papers">
+    <figure><button class="shot" type="button"><img loading="lazy" src="dubai/img/pdf-bilingual.webp" width="1405" height="1350" alt="Tax invoice in Arabic and English" data-ar-alt="فاتورة ضريبية بالعربية والإنجليزية"></button><figcaption data-ar="العربية والإنجليزية جنباً إلى جنب">Arabic and English side by side</figcaption></figure>
+    <figure><button class="shot" type="button"><img loading="lazy" src="dubai/img/pdf-standard.webp" width="1405" height="1350" alt="Tax invoice, standard layout" data-ar-alt="فاتورة ضريبية بالتصميم القياسي"></button><figcaption data-ar="التصميم القياسي">Standard layout</figcaption></figure>
+    <figure><button class="shot" type="button"><img loading="lazy" src="dubai/img/pdf-slip.webp" width="820" height="1354" alt="Simplified tax invoice on 80 mm paper" data-ar-alt="فاتورة ضريبية مبسطة على ورق 80 مم"></button><figcaption data-ar="إيصال صغير 80 مم">Small receipt, 80 mm</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="stock" class="teal"><div class="w">
+  <h2 data-ar="اعرف ما لديك من مخزون وكم يساوي">Know what you have, and what it is worth</h2>
+  <p class="lead" data-ar="كل شراء وبيع يحدّث المخزون فوراً. ولا يمكن لمكتبك إخراج أكثر مما لديك.">Every purchase and sale updates the stock at once. Your office can never invoice out more than you have.</p>
+  <div class="pair">
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/products-m.webp"><img loading="lazy" src="dubai/img/en/products.webp" width="2560" height="1600" alt="Product list with pictures and prices" data-ar-alt="قائمة المنتجات بالصور والأسعار"></picture></button><figcaption data-ar="منتجات بالصور والباركود والفئات وقوائم الأسعار">Products with pictures, barcodes, categories and price lists</figcaption></figure>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/stock-m.webp"><img loading="lazy" src="dubai/img/en/stock.webp" width="2560" height="1600" alt="Closing stock report with quantity and value" data-ar-alt="تقرير مخزون آخر المدة بالكمية والقيمة"></picture></button><figcaption data-ar="كمية المخزون وقيمته في أي تاريخ">Quantity and value of the stock on any date</figcaption></figure>
+  </div>
+  <ul class="ok cols">
+    <li data-ar="فواتير الموردين ومرتجعات المشتريات">Supplier bills and purchase returns</li>
+    <li data-ar="تسوية التالف والمفقود">Adjust damaged and lost goods</li>
+    <li data-ar="تنبيه عند انخفاض الكمية">Warning when an item runs low</li>
+    <li data-ar="حركة كل صنف، دخولاً وخروجاً">Every movement of every item, in and out</li>
+    <li data-ar="استيراد المنتجات من Excel">Import products from Excel</li>
+    <li data-ar="إخفاء سعر التكلفة عن الموظفين">Hide cost prices from staff</li>
+  </ul>
+</div></section>
+
+<section id="money" class="blue"><div class="w">
+  <div class="two flip">
+    <div>
+      <h2 data-ar="حساباتك تُنجز نفسها">Your accounts keep themselves</h2>
+      <p class="lead" data-ar="كل فاتورة وسند يُقيَّد في الحسابات تلقائياً. اضغط على أي رقم لترى من أين جاء.">Every invoice and receipt goes into the books by itself. Click any figure to see where it comes from.</p>
+      <ul class="ok">
+        <li data-ar="الأرباح والخسائر والميزانية العمومية وميزان المراجعة">Profit and loss, balance sheet, trial balance</li>
+        <li data-ar="دفتر الصندوق ودفتر البنك والشيكات">Cash book, bank book and cheques</li>
+        <li data-ar="من يدين لك، وكم، ومنذ متى">Who owes you, how much and since when</li>
+        <li data-ar="كل تقرير بصيغة Excel أو PDF">Every report as Excel or PDF</li>
+      </ul>
+    </div>
+    <figure>
+      <video class="shot" muted loop playsinline controls preload="none" width="1920" height="1200" poster="dubai/video/figures-en.webp" src="dubai/video/figures-en.mp4" aria-label="From the dashboard to the reports"></video>
+      <figcaption data-ar="تسجيل حقيقي: من لوحة التحكم إلى الربح ثم المخزون">Real recording: from the dashboard to the profit, then the stock</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="ai" class="pink"><div class="w">
+  <div class="two">
+    <div>
+      <h2 data-ar="اسأل عملك، واحصل على جواب">Ask your business, get an answer</h2>
+      <p class="lead" data-ar="اكتب سؤالك أو قله بالعربية أو الإنجليزية أو الهندية أو بلغة أخرى. تأتي الإجابة من أرقامك أنت.">Type or speak, in Arabic, English, Hindi or another language. The answer comes from your own figures.</p>
+      <ul class="ask">
+        <li data-ar="كم بعنا هذا الشهر، حسب العميل؟">How much did we sell this month, by customer?</li>
+        <li data-ar="ما الفواتير المتأخرة السداد؟">Which invoices are overdue?</li>
+        <li data-ar="ما رصيد النقد والبنك لدينا؟">What is our cash and bank balance?</li>
+      </ul>
+    </div>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/assistant-m.webp"><img loading="lazy" src="dubai/img/en/assistant.webp" width="2560" height="1600" alt="The AI assistant open beside the dashboard" data-ar-alt="المساعد الذكي مفتوح بجانب لوحة التحكم"></picture></button><figcaption data-ar="المساعد متاح في كل شاشة">The assistant is there on every screen</figcaption></figure>
+  </div>
+  <div class="two flip gap">
+    <div>
+      <h3 class="big" data-ar="تحدث معه، ولا تكتب">Talk to it, do not type</h3>
+      <p class="lead" data-ar="اضغط على الميكروفون واسأل. يجيبك بصوته، ويعرض الأرقام، ويفتح لك الفاتورة معبأة.">Press the microphone and ask. It answers aloud, shows the figures, and opens the invoice filled in.</p>
+      <ul class="ask">
+        <li data-ar="ما الفواتير المتأخرة السداد؟">Which invoices are overdue?</li>
+        <li data-ar="جهّز فاتورة مبيعات لـ Marina Crest: غلايتان كهربائيتان.">Please make a sales invoice for Marina Crest: two electric kettles.</li>
+      </ul>
+    </div>
+    <figure>
+      <video class="shot" data-sound playsinline controls preload="none" width="1920" height="1200" poster="dubai/video/voice.webp" src="dubai/video/voice.mp4" aria-label="A spoken conversation with the assistant"></video>
+      <figcaption data-ar="تسجيل حقيقي مع الصوت، بالإنجليزية: اضغط للتشغيل. السائل صوت مولّد بالحاسوب.">Real recording with sound: press play. The person asking is a computer voice.</figcaption>
+    </figure>
+  </div>
+  <div class="two gap" id="readbill">
+    <div>
+      <h3 class="big" data-ar="يقرأ فواتير الموردين بدلاً منك">It reads your suppliers’ bills</h3>
+      <p class="lead" data-ar="ارفع الفاتورة PDF أو صورة. يعبئ BMS المورد والتواريخ والمنتجات والكميات والأسعار والضريبة.">Upload the bill as a PDF or a photo. BMS fills in the supplier, dates, products, quantities, prices and tax.</p>
+      <ul class="ok">
+        <li data-ar="يربط الأصناف بمنتجاتك">Matches the items with your own products</li>
+        <li data-ar="ينبهك إذا اختلف الإجمالي">Warns you when the total does not agree</li>
+        <li data-ar="لا يُحفظ شيء حتى تراجعه وتحفظه">Nothing is saved until you check it and save it</li>
+      </ul>
+    </div>
+    <figure>
+      <video class="shot" muted loop playsinline controls preload="none" width="1920" height="1200" poster="dubai/video/bill-en.webp" src="dubai/video/bill-en.mp4" aria-label="Reading a supplier’s bill"></video>
+      <figcaption data-ar="تسجيل حقيقي: فاتورة تجريبية من أربعة أصناف. اختصرنا وقت الانتظار.">Real recording: a sample bill with four items. The waiting time is cut short.</figcaption>
+    </figure>
+  </div>
+  <div class="four">
+    <div><h3 data-ar="يجهّز المستندات">It prepares papers</h3><p data-ar="قل من وماذا، فتُفتح الفاتورة أو السند معبأً. وأنت وحدك من يحفظه.">Say who and what, and the invoice or receipt opens filled in. Only you can save it.</p></div>
+    <div><h3 data-ar="ينصحك كل يوم">It gives daily tips</h3><p data-ar="نصائح قصيرة من أرقامك على لوحة التحكم.">Short advice from your own figures, on the dashboard.</p></div>
+    <div><h3 data-ar="يكتب لك">It writes for you</h3><p data-ar="منشورات ونشرات بريدية، ويترجمها إلى لغات عملائك.">Posts and newsletters, also translated into your customers’ languages.</p></div>
+    <div><h3 data-ar="يفهم الدفعات أيضاً">It knows payments too</h3><p data-ar="أرفق إشعار تحويل بنكي، فيُفتح سند الصرف معبأً.">Attach a transfer confirmation, and the payment opens filled in.</p></div>
+  </div>
+  <p class="note" data-ar="تعمل ميزات الذكاء الاصطناعي بخدمة Google Gemini وبمفتاحك الخاص، وتبقى متوقفة حتى توافق. راجع الإجابات المهمة قبل الاعتماد عليها.">The AI features use Google Gemini with your own key and stay off until you agree. Check important answers before you act on them.</p>
+</div></section>
+
+<section id="customers" class="rose"><div class="w">
+  <h2 data-ar="اكسب عملاء جدداً وابقَ على تواصل معهم">Win new customers, and stay in touch</h2>
+  <p class="lead" data-ar="من أول سؤال على واتساب إلى الفاتورة المدفوعة، في البرنامج نفسه.">From the first question on WhatsApp to the paid invoice, in the same program.</p>
+  <div class="pair">
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/campaign-m.webp"><img loading="lazy" src="dubai/img/en/campaign.webp" width="2560" height="1600" alt="Ready campaign plans for Ramadan, Eid and special offers" data-ar-alt="خطط حملات جاهزة لرمضان والعيد والعروض الخاصة"></picture></button><figcaption data-ar="خطط جاهزة لرمضان والعيد والعروض، أو اقتراحات من الذكاء الاصطناعي">Ready plans for Ramadan, Eid and offers, or suggestions by AI</figcaption></figure>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/newsletter-m.webp"><img loading="lazy" src="dubai/img/en/newsletter.webp" width="2560" height="1600" alt="Ready newsletter designs for offers, Ramadan, Eid and National Day" data-ar-alt="تصاميم نشرات جاهزة للعروض ورمضان والعيد واليوم الوطني"></picture></button><figcaption data-ar="نشرات جاهزة لكل مناسبة، يقرؤها كل شخص بلغته">Ready newsletters for every occasion, each person reads their own language</figcaption></figure>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/fillmonth-m.webp"><img loading="lazy" src="dubai/img/en/fillmonth.webp" width="2560" height="1600" alt="Content calendar: fill the month with ideas" data-ar-alt="تقويم المحتوى: املأ الشهر بالأفكار"></picture></button><figcaption data-ar="أفكار منشورات لشهر كامل بضغطة واحدة">Post ideas for a whole month in one click</figcaption></figure>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/contacts-m.webp"><img loading="lazy" src="dubai/img/en/contacts.webp" width="2560" height="1600" alt="List of contacts" data-ar-alt="قائمة جهات الاتصال"></picture></button><figcaption data-ar="كل من تراسلهم في مكان واحد">Everyone you write to, in one place</figcaption></figure>
+  </div>
+  <ul class="ok cols">
+    <li data-ar="لكل عميل محتمل مسؤول وخطوة تالية">Every lead has one owner and a next step</li>
+    <li data-ar="صفحة «اليوم» تخبرك بمن تتصل">The page “Today” says whom to call</li>
+    <li data-ar="نماذج وروابط واتساب ورموز QR">Forms, WhatsApp links and QR codes</li>
+    <li data-ar="عملاء محتملون من إعلانات Google وملفات Facebook">Leads from Google Ads and Facebook files</li>
+    <li data-ar="عرض سعر وفاتورة من العميل المحتمل مباشرة">Estimate and invoice straight from a lead</li>
+    <li data-ar="كم كلفت الحملة وكم جلبت">What a campaign cost, and what it brought</li>
+  </ul>
+</div></section>
+
+<section id="pos" class="orange"><div class="w">
+  <div class="two">
+    <div>
+      <h2 data-ar="بيع سريع في المحل، حتى دون إنترنت">Fast sales at the counter, even without internet</h2>
+      <p class="lead" data-ar="برنامج نقطة بيع لأجهزة Windows. تصل كل عملية بيع إلى فواتيرك ومخزونك تلقائياً.">A till program for Windows PCs. Every sale arrives in your invoices and stock by itself.</p>
+      <ul class="ok">
+        <li data-ar="يبيع حتى 3 أيام دون اتصال">Sells for up to 3 days without a connection</li>
+        <li data-ar="باركود، وطابعة إيصالات، ودرج نقود">Barcode scanner, receipt printer and cash drawer</li>
+        <li data-ar="نقداً أو بالبطاقة أو على دفعات مختلفة أو بالآجل">Cash, card, split payment or on credit</li>
+        <li data-ar="علّق فاتورة واخدم العميل التالي">Hold a bill and serve the next customer</li>
+        <li data-ar="دخول الكاشير برمز PIN، وعدّ النقد في كل وردية">Cashiers sign in with a PIN, and count the cash each shift</li>
+      </ul>
+    </div>
+    <figure>
+      <video class="shot" muted loop playsinline controls preload="none" width="1920" height="1080" poster="dubai/video/pos-en.webp" src="dubai/video/pos-en.mp4" aria-label="A cash sale on the till"></video>
+      <figcaption data-ar="تسجيل حقيقي: خمس قطع، دفع نقدي، والباقي في ثوانٍ">Real recording: five items, paid in cash, with the change in seconds</figcaption>
+    </figure>
+  </div>
+  <p class="note" data-ar="نقطة البيع وحدة إضافية. وهي غير متاحة في السعودية بعد.">Point of sale is an extra module. It is not available in Saudi Arabia yet.</p>
+</div></section>
+
+<section class="lav"><div class="w">
+  <div class="two flip">
+    <div>
+      <h2 data-ar="العربية بضغطة واحدة">Arabic with one click</h2>
+      <p class="lead" data-ar="كل شاشة من اليمين إلى اليسار. يختار كل موظف لغته: العربية أو الإنجليزية أو الهندية.">Every screen turns right to left. Each person chooses their own language: Arabic, English or Hindi.</p>
+    </div>
+    <figure>
+      <video class="shot" muted loop playsinline controls preload="none" width="1920" height="1200" poster="dubai/video/language.webp" src="dubai/video/language.mp4" aria-label="Switching BMS from English to Arabic"></video>
+      <figcaption data-ar="تسجيل حقيقي: من الإنجليزية إلى العربية">Real recording: from English to Arabic</figcaption>
+    </figure>
+  </div>
+  <div class="two" style="margin-top:clamp(48px,6vw,88px)">
+    <div class="phone tel"><video muted loop playsinline controls preload="none" width="780" height="1560" poster="dubai/video/phone-en.webp" src="dubai/video/phone-en.mp4" aria-label="BMS on a phone"></video></div>
+    <div>
+      <h2 data-ar="عملك في جيبك">Your business in your pocket</h2>
+      <p class="lead" data-ar="يعمل BMS في متصفح الهاتف أو الجهاز اللوحي أو الحاسوب. لا تحتاج إلى تثبيت أي شيء.">BMS works in the browser of your phone, tablet or computer. There is nothing to install.</p>
+      <ul class="ok">
+        <li data-ar="شاهد مبيعاتك وأنت خارج المكتب">See your sales when you are out</li>
+        <li data-ar="أصدر فاتورة وأنت عند العميل">Make an invoice at the customer’s place</li>
+        <li data-ar="اسأل المساعد بصوتك">Ask the assistant with your voice</li>
+        <li data-ar="مظهر فاتح أو داكن">Light or dark look</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="safe" class="dark"><div class="w">
+  <h2 data-ar="بياناتك ملكك، وفي أمان">Your data is yours, and safe</h2>
+  <div class="two gap2">
+    <ul class="ok">
+      <li data-ar="نسخة احتياطية يومية على Google Drive الخاص بك، واستعادة عند الحاجة">A backup every day to your own Google Drive, and restore when you need it</li>
+    <li data-ar="قاعدة بيانات منفصلة لكل شركة">A separate database for each business</li>
+    <li data-ar="سجل يبين من غيّر ماذا ومتى">A log of who changed what, and when</li>
+    <li data-ar="رمز ثانٍ عند تسجيل الدخول إن أردت">A second code at sign-in, if you want it</li>
+    </ul>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/roles-m.webp"><img loading="lazy" src="dubai/img/en/roles.webp" width="2560" height="1600" alt="Permissions for every screen" data-ar-alt="صلاحيات لكل شاشة"></picture></button><figcaption data-ar="قرر لكل شاشة من يرى ومن يعدّل">Decide for every screen who may see and change</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2 data-ar="جاهز لضريبة بلدك">Ready for the tax of your country</h2>
+  <dl class="lands" id="lands"></dl>
+  <p class="note" data-ar="يصدر BMS فواتير ضريبية بصيغة PDF. إرسال الفواتير الإلكترونية إلى الجهات الضريبية مخطط له وغير متاح بعد.">BMS makes tax invoices as PDF. Sending e-invoices to the tax authorities is planned and not available yet.</p>
+</div></section>
+
+<section id="features" class="mint"><div class="w">
+  <h2 data-ar="كل المزايا في صفحة واحدة">All features at a glance</h2>
+  <div class="all" id="all"></div>
+</div></section>
+
+<section><div class="w">
+  <div class="two">
+    <div>
+      <h2 data-ar="شغّل ما تحتاجه فقط">Turn on only what you need</h2>
+      <p class="lead" data-ar="أوقف وحدة فتختفي من القوائم، وتعود سجلاتها عند تشغيلها من جديد.">Turn a module off and it leaves the menu. Its records come back when you turn it on again.</p>
+    </div>
+    <figure><button class="shot m" type="button"><picture><source media="(max-width:640px)" srcset="dubai/img/en/modules-m.webp"><img loading="lazy" src="dubai/img/en/modules.webp" width="2560" height="1600" alt="Modules with on and off switches" data-ar-alt="الوحدات مع مفاتيح التشغيل والإيقاف"></picture></button></figure>
+  </div>
+  <div class="plans">
+    <article class="teal"><h3 data-ar="الأساسية">Basic</h3><p data-ar="الشراء والبيع والمخزون والنقد والحسابات الكاملة مع الضريبة.">Buy, sell, stock, cash and full accounts with tax.</p></article>
+    <article class="orange"><h3 data-ar="المبتدئة">Starter</h3><p data-ar="كل ما في الأساسية، مع المرتجعات وأعمار الديون والعملاء المحتملين.">Everything in Basic, plus returns, late payers and leads.</p></article>
+    <article class="violet"><h3 data-ar="الكاملة">Full</h3><p data-ar="كل ما في المبتدئة، مع الذكاء الاصطناعي والحملات والنشرات وتقويم المحتوى.">Everything in Starter, plus AI, campaigns, newsletters and the content calendar.</p></article>
+  </div>
+</div></section>
+
+<section class="end"><div class="w">
+  <h2 data-ar="دعنا نريك BMS">Let us show you BMS</h2>
+  <p class="lead" data-ar="أخبرنا عن شركتك، ونقترح لك الخطة المناسبة ونرسل لك السعر.">Tell us about your business. We suggest a plan and send you a price.</p>
+  <div class="go">
+    <a class="btn" data-sales href="https://bms.icomtechnologies.in/contact-sales" data-ar="تواصل مع المبيعات">Contact sales</a>
+    <a class="btn line" href="mailto:bmsadmin@icomtechnologies.in"><bdi>bmsadmin@icomtechnologies.in</bdi></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <span data-ar="BMS، نظام إدارة الأعمال من ICOM Technologies">BMS, Business Management System by ICOM Technologies</span>
+  <span data-ar="كل الشاشات ومقاطع الفيديو من البرنامج الحقيقي، ببيانات شركة تجريبية.">All screens and videos are from the real program, with the data of a demo company.</span>
+</div></footer>
+
+<dialog id="zoom"><button type="button" data-ar="إغلاق">Close</button><img src="img/logo.png" alt=""></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),both=(tag,[en,ar])=>`<${tag} data-ar="${ar}">${en}</${tag}>`;
+const icon={
+ sell:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/>',box:'<path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/>',
+ money:'<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',ai:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 17v4M17 19h4"/>',
+ people:'<circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6M18 14c2 1 3 3 3 6"/>',till:'<path d="M5 10h14l1.500 10h-17zM8 10V4h8v6M9 14h.01M12 14h.01M15 14h.01M9 17h6"/>',
+ lang:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',safe:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/>'};
+$('jump').innerHTML=[
+ ['sell','violet','sell',['Sell','البيع'],['Estimate, invoice, delivery, receipt','عرض سعر، فاتورة، تسليم، قبض']],
+ ['stock','teal','box',['Buy and stock','الشراء والمخزون'],['Always know what is left','اعرف دائماً ما تبقى لديك']],
+ ['money','blue','money',['Accounts','الحسابات'],['Profit and balances, any day','الربح والأرصدة في أي يوم']],
+ ['ai','pink','ai',['AI assistant','المساعد الذكي'],['Ask, speak, or upload a bill','اسأل أو تحدث أو ارفع فاتورة']],
+ ['customers','pink','people',['Customers','العملاء'],['Leads, campaigns, newsletters','عملاء محتملون وحملات ونشرات']],
+ ['pos','orange','till',['Shop counter','المحل'],['A till that works offline','نقطة بيع تعمل دون إنترنت']],
+ ['safe','dark','safe',['Safe','الأمان'],['Daily backup, own database','نسخ يومي وقاعدة بيانات خاصة']],
+ ['features','violet','lang',['Everything','كل المزايا'],['The full list of features','القائمة الكاملة للمزايا']],
+].map(([to,c,i,t,s])=>`<li><a class="${c}" href="#${to}"><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${both('h3',t)}${both('span',s)}</a></li>`).join('');
+
+$('lands').innerHTML=[
+ ['violet',['United Arab Emirates','الإمارات'],['5% VAT','ضريبة 5%'],['Tax invoices with your TRN','فواتير ضريبية برقمك الضريبي']],
+ ['teal',['Oman','سلطنة عُمان'],['5% VAT','ضريبة 5%'],['Rial with three decimals','الريال بثلاث خانات عشرية']],
+ ['blue',['Saudi Arabia','السعودية'],['15% VAT','ضريبة 15%'],['Books in riyal, bilingual invoices','حسابات بالريال وفواتير بلغتين']],
+ ['pink',['Kuwait','الكويت'],['No VAT','بلا ضريبة'],['Tax stays off your papers','لا تظهر الضريبة في مستنداتك']],
+ ['orange',['India','الهند'],['GST','GST'],['GSTIN, HSN, CGST, SGST and IGST','GSTIN وHSN وCGST وSGST وIGST']],
+].map(([c,a,n,t])=>`<div class="${c}">${both('dt',a)}<dd class="n" data-ar="${n[1]}">${n[0]}</dd>${both('dd',t)}</div>`).join('');
+
+$('all').innerHTML=[
+ ['#6d28d9',['Sales','المبيعات'],[['Estimates with approval and revisions','عروض أسعار مع الموافقة والمراجعات'],['Sales invoices, cash or credit','فواتير مبيعات نقداً أو بالآجل'],['Delivery notes, also in parts','إشعارات تسليم، وعلى دفعات أيضاً'],['Returns with a credit note','مرتجعات مع إشعار دائن'],['Credit limits and due dates','حدود ائتمان وتواريخ استحقاق'],['Discount per product or on the total','خصم لكل منتج أو على الإجمالي'],['Price lists per customer','قوائم أسعار لكل عميل']]],
+ ['#0f766e',['Purchases and stock','المشتريات والمخزون'],[['Purchase bills and returns','فواتير مشتريات ومرتجعات'],['Goods received note','إشعار استلام بضاعة'],['Goods, services and digital products','بضائع وخدمات ومنتجات رقمية'],['Pictures, barcodes, units, categories','صور وباركود ووحدات وفئات'],['Stock adjustments and stock ledger','تسويات المخزون وحركة المخزون'],['Closing stock on any date','مخزون آخر المدة في أي تاريخ']]],
+ ['#1d4ed8',['Cash and bank','النقد والبنك'],[['Receipts and payments','سندات القبض والصرف'],['Expenses with tax','مصروفات مع الضريبة'],['Advances','دفعات مقدمة'],['Cheques, cleared or returned','شيكات محصّلة أو مرتجعة'],['Transfers between cash and bank','تحويلات بين الصندوق والبنك'],['Many currencies, gains and losses worked out','عملات متعددة مع احتساب فروق العملة']]],
+ ['#1d4ed8',['Accounts and reports','الحسابات والتقارير'],[['Ready chart of accounts','دليل حسابات جاهز'],['Journal, ledgers, trial balance','اليومية والأستاذ وميزان المراجعة'],['Profit and loss, balance sheet','الأرباح والخسائر والميزانية العمومية'],['Customer statements and late payers','كشوف العملاء والمتأخرون في السداد'],['Cost centres and projects','مراكز التكلفة والمشاريع'],['Closing the year and locking periods','إقفال السنة وقفل الفترات'],['Dashboard that refreshes itself','لوحة تحكم تتحدث تلقائياً']]],
+ ['#be185d',['Artificial intelligence','الذكاء الاصطناعي'],[['Chat assistant in many languages','مساعد كتابي بلغات عديدة'],['Voice assistant','مساعد صوتي'],['Reads supplier bills','قراءة فواتير الموردين'],['Prepares invoices, receipts and customers','تجهيز الفواتير والسندات والعملاء'],['Daily tips on the dashboard','نصائح يومية على لوحة التحكم'],['Writes and translates posts and newsletters','كتابة المنشورات والنشرات وترجمتها']]],
+ ['#be185d',['Customers and marketing','العملاء والتسويق'],[['Leads on a board, with reminders','لوحة عملاء محتملين مع تذكيرات'],['Forms, links and QR codes','نماذج وروابط ورموز QR'],['Campaigns with cost and result','حملات بتكلفتها ونتيجتها'],['Content calendar and picture maker','تقويم محتوى وأداة تصميم صور'],['Newsletters with unsubscribe','نشرات بريدية مع إلغاء الاشتراك']]],
+ ['#c2410c',['Point of sale','نقطة البيع'],[['Windows till, works offline','نقطة بيع على Windows تعمل دون إنترنت'],['Shifts, cash count and cashiers','ورديات وعدّ النقد والكاشيرات'],['Receipts on 58 and 80 mm paper','إيصالات على ورق 58 و80 مم'],['Returns with a supervisor’s PIN','مرتجعات برمز المشرف'],['Own dashboard and nine reports','لوحة تحكم خاصة وتسعة تقارير']]],
+ ['#6d28d9',['Papers','المستندات'],[['Several PDF designs','تصاميم PDF متعددة'],['Arabic and English on one page','العربية والإنجليزية في صفحة واحدة'],['Logo, seal and signature','شعار وختم وتوقيع'],['Email from your own address','إرسال من بريدك الخاص'],['Files attached to documents','ملفات مرفقة بالمستندات']]],
+ ['#0f766e',['Setup and safety','الإعداد والأمان'],[['Users, roles and permissions','مستخدمون وأدوار وصلاحيات'],['Audit log','سجل التدقيق'],['Daily backup to Google Drive','نسخ احتياطي يومي إلى Google Drive'],['Two-step sign-in','تسجيل دخول بخطوتين'],['Import from Excel, export to Excel','استيراد من Excel وتصدير إليه'],['Search everything with one box','بحث في كل شيء من مربع واحد'],['Arabic, English and Hindi','العربية والإنجليزية والهندية']]],
+].map(([c,t,l])=>`<div style="--c:${c}">${both('h3',t)}<ul>${l.map(x=>both('li',x)).join('')}</ul></div>`).join('');
+
+/* Language: the English text stands in the page, the Arabic beside it in data-ar */
+const root=document.documentElement,texts=[...document.querySelectorAll('[data-ar]')],pics=[...document.querySelectorAll('[data-ar-alt]')];
+for(const e of texts)e.dataset.en=e.textContent;
+for(const e of pics)e.dataset.enAlt=e.alt;
+const media=[...document.querySelectorAll('img,source,video')];
+const path=(s,l)=>s.replace(/img\/(en|ar)\//,`img/${l}/`).replace(/-(en|ar)\.(mp4|webp)$/,`-${l}.$2`);
+function show(l){
+  if(l===root.lang)return;
+  root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+  document.title=l==='ar'?'كتيّب BMS':'BMS brochure';
+  for(const e of texts)e.textContent=e.dataset[l];
+  for(const e of pics)e.alt=l==='ar'?e.dataset.arAlt:e.dataset.enAlt;
+  for(const e of media)for(const a of['srcset','poster','src']){const v=e.getAttribute(a);if(v){const n=path(v,l);if(n!==v)e.setAttribute(a,n)}}
+  for(const a of document.querySelectorAll('[data-sales]'))a.href=`https://bms.icomtechnologies.in/${l==='ar'?'ar/':''}contact-sales`;
+  $('lang').textContent=l==='ar'?'English':'عربي';$('lang').lang=l==='ar'?'en':'ar';
+  try{localStorage.setItem('bms-brochure',l)}catch{}
+  for(const v of seen)play(v);
+}
+/* Videos play while they are on the screen, without sound; with reduced motion only when asked */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,seen=new Set;
+const play=v=>{if(!calm&&!('sound' in v.dataset))v.play().catch(()=>{})};
+const eye=new IntersectionObserver(l=>{for(const x of l)if(x.isIntersecting){seen.add(x.target);play(x.target)}else{seen.delete(x.target);x.target.pause()}},{threshold:.4});
+for(const v of document.querySelectorAll('video'))eye.observe(v);
+
+$('lang').onclick=()=>show(root.lang==='en'?'ar':'en');
+const hash=()=>{if(location.hash==='#ar')show('ar');if(location.hash==='#en')show('en')};
+let kept='';try{kept=localStorage.getItem('bms-brochure')||''}catch{}
+if(kept==='ar')show('ar');
+hash();addEventListener('hashchange',hash);
+
+const zoom=$('zoom');
+for(const b of document.querySelectorAll('button.shot'))b.onclick=()=>{const i=b.querySelector('img'),z=zoom.querySelector('img');z.src=i.currentSrc||i.src;z.alt=i.alt;zoom.className=i.naturalHeight>i.naturalWidth*.9?'tall':'';zoom.showModal();zoom.scrollTop=0};
+zoom.onclick=e=>{if(e.target===zoom||e.target.tagName==='BUTTON')zoom.close()};
+}
+</script>
+</body>
+</html>
