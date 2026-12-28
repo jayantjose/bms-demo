@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BMS, Business Management System</title>
+<meta name="description" content="BMS runs sales, purchases, stock, cash, accounts and customers in one place. Choose your country: Dubai, Oman or India.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500&family=Mukta:wght@500&family=Inter:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1a1033;--soft:#574d70;--sun:#fbbf24;--head:'Plus Jakarta Sans','Segoe UI',sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Inter,'IBM Plex Sans Arabic',Mukta,'Segoe UI',sans-serif}
+h1,h2{font-family:var(--head);font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px)}
+h2{font-size:28px}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+header .w{display:flex;align-items:center;gap:12px;height:64px}
+header b{font:800 20px var(--head)}
+header a{margin-inline-start:auto;color:#6d28d9;font-weight:700;padding-block:10px}
+.hero{color:#fff;background:linear-gradient(135deg,#6d28d9,#be185d 60%,#c2410c);padding-block:clamp(44px,6vw,84px) 150px}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:60ch;margin-top:16px}
+.pick{margin-top:28px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:-110px;padding-bottom:64px}
+.card{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--c);color:#fff;text-decoration:none;box-shadow:0 18px 50px #1a103340;transition:translate .2s}
+.card:hover{translate:0 -4px}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.card div{display:flex;flex-direction:column;gap:8px;padding:24px;flex:1}
+.card strong{margin-top:auto;padding-top:12px;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+footer{background:#1a1033;color:#fff;font-size:15px;padding-block:28px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="w"><img src="img/logo.png" alt="" width="40" height="40"><b>BMS</b><a href="https://bms.icomtechnologies.in/contact-sales">Contact sales</a></div></header>
+<main>
+<section class="hero"><div class="w">
+  <h1>Run your whole business in one place</h1>
+  <p class="lead">Sales, purchases, stock, cash, accounts and customers in one easy program. On your computer and your phone, with an AI assistant that answers your questions.</p>
+  <p class="pick">Choose your country to see BMS at work</p>
+</div></section>
+<div class="w"><div class="cards">
+  <a class="card" style="--c:#6d28d9" href="dubai/"><img src="dubai/img/en/dashboard.webp" width="2560" height="1600" alt=""><div><h2>Dubai</h2><p>English and <span lang="ar">العربية</span></p><strong>See BMS for Dubai</strong></div></a>
+  <a class="card" style="--c:#be185d" href="oman/"><img src="img/en/dashboard.webp" width="2560" height="1600" alt=""><div><h2>Oman</h2><p>English and <span lang="ar">العربية</span></p><strong>See BMS for Oman</strong></div></a>
+  <a class="card" style="--c:#c2410c" href="india/"><img src="india/img/en/dashboard.webp" width="2560" height="1600" alt=""><div><h2>India</h2><p>English and <span lang="hi">हिन्दी</span></p><strong>See BMS for India</strong></div></a>
+</div></div>
+</main>
+<footer><div class="w"><span>BMS, Business Management System by ICOM Technologies</span><span>All screens are from the real program, with the data of demo companies.</span></div></footer>
+</body>
+</html>
